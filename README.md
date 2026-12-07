@@ -1,2 +1,6 @@
-# final-project-git
-Final project for Introduction to Git and GitHub
+# Final Project - Git and GitHub
+
+Mashruucan waa mashruuca ugu dambeeya ee koorsada Introduction to Git and GitHub.
+
+## Author
+Abdikani Ahmed Ali
